@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&height=150&color=194350&text=Rahul%20Kumar&fontSize=46&fontColor=F3EEE4&fontAlignY=42&desc=AI%20Engineer%20%C2%B7%20Data%20Scientist&descSize=17&descAlignY=72&descColor=D9C7A3" width="100%" alt="Rahul Kumar, AI Engineer and Data Scientist" />
 
 <a href="https://github.com/Rahulk9520">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F7F93&center=true&vCenter=true&width=640&lines=I+build+AI+that+listens%2C+sees+and+predicts;AI+Agents%2C+Computer+Vision+and+NLP;Master+of+Applied+AI+%40+Deakin+University;Co-author+%40+PrivateNLP%2C+ACL+2024;Code+is+my+canvas%2C+AI+is+my+paint" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F7F93&center=true&vCenter=true&width=640&lines=I+build+AI+that+listens%2C+sees+and+predicts;AI+Agents+%E2%9C%A6+Computer+Vision+%E2%9C%A6+NLP;Master+of+Applied+AI+%40+Deakin+University;Co-author+%40+PrivateNLP%2C+ACL+2024;Code+is+my+canvas%2C+AI+is+my+paint" alt="Typing SVG" />
 </a>
 
 <p>
@@ -14,7 +14,7 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Focus-AI%20Agents%20%C2%B7%20Computer%20Vision%20%C2%B7%20NLP-194350?style=flat-square&labelColor=0F2A33" alt="Focus" />
+  <img src="https://img.shields.io/badge/Focus-AI%20Agents%20%E2%9C%A6%20Computer%20Vision%20%E2%9C%A6%20NLP-194350?style=flat-square&labelColor=0F2A33" alt="Focus" />
   <img src="https://img.shields.io/badge/Certified-Azure%20AI%20Fundamentals-24586A?style=flat-square&logo=microsoftazure&logoColor=white&labelColor=0F2A33" alt="Azure AI Fundamentals" />
   <img src="https://img.shields.io/badge/Based%20in-Australia-2F6E82?style=flat-square&labelColor=0F2A33" alt="Based in Australia" />
 </p>
@@ -64,36 +64,36 @@ AI engineer and data scientist with a **Master of Applied AI (Professional) from
 
 ## Tech stack
 
-<h4 align="center">Programming &amp; Data Science</h4>
+### Programming & Data Science
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-194350?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-194350?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Pandas-194350?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Apache%20Spark-194350?style=for-the-badge&logo=apachespark&logoColor=white" alt="Apache Spark" />
+  <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apache-spark&logoColor=white" />
 </p>
 
-<h4 align="center">AI / ML Frameworks</h4>
+### AI/ML Frameworks
 <p align="center">
-  <img src="https://img.shields.io/badge/TensorFlow-24586A?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/PyTorch-24586A?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-24586A?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-Learn" />
-  <img src="https://img.shields.io/badge/Transformers-24586A?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face Transformers" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Transformers-FFB300?style=for-the-badge&logo=huggingface&logoColor=white" />
 </p>
 
-<h4 align="center">Cloud &amp; DevOps</h4>
+### Cloud & DevOps
 <p align="center">
-  <img src="https://img.shields.io/badge/Microsoft%20Azure-2F6E82?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure" />
-  <img src="https://img.shields.io/badge/Google%20Cloud-2F6E82?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
-  <img src="https://img.shields.io/badge/Docker-2F6E82?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Kubernetes-2F6E82?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
 </p>
 
-<h4 align="center">Tools &amp; Platforms</h4>
+### Tools & Platforms
 <p align="center">
-  <img src="https://img.shields.io/badge/Tableau-B08D57?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau" />
-  <img src="https://img.shields.io/badge/Colab-B08D57?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab" />
-  <img src="https://img.shields.io/badge/Notion-B08D57?style=for-the-badge&logo=notion&logoColor=white" alt="Notion" />
-  <img src="https://img.shields.io/badge/Trello-B08D57?style=for-the-badge&logo=trello&logoColor=white" alt="Trello" />
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
+  <img src="https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" />
+  <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" />
+  <img src="https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white" />
 </p>
 
 ## Featured projects
